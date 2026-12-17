@@ -1,3 +1,7 @@
+# IntelliJ Files
+/.idea
+so-sincronismo-deadlock-java.iml
+
 # Compiled class file
 *.class
 
